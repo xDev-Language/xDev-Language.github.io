@@ -1,0 +1,7 @@
+# xDev-Language.github.io
+*.exe
+*.log
+
+.site/
+node_modules/
+tmp
