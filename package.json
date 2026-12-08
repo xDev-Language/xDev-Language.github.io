@@ -1,0 +1,11 @@
+{
+  "name": "xdev-documentation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "xDev language reference, generated from executable PRG documentation.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node assets/build-doc.cjs",
+    "build": "node assets/build-doc.cjs --out"
+  }
+}

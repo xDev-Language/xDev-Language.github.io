@@ -1,0 +1,6 @@
+# xDev-Language.github.io
+*.exe
+*.log
+
+/.site/
+/tmp/
